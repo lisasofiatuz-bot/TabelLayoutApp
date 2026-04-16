@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:padding="16dp"
+    android:stretchColumns="1">
+
+    <!-- Judul -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🍰 Dessert Menu"
+        android:background=""
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#6D4C41"
+        android:gravity="center"
+        android:layout_marginBottom="22dp"/>
+
+    <!-- Header -->
+    <TableRow android:background="#6D4C41">
+        <TextView
+            android:text="Menu"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:padding="14dp"/>
+
+        <TextView
+            android:text="Price"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:padding="14dp"/>
+    </TableRow>
+
+    <!-- Item 1 -->
+    <TableRow android:background="#D7CCC8" >
+        <TextView android:text="Tiramisu Cake"
+            android:padding="12dp"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+        <TextView android:text="Rp15.000"
+            android:padding="12dp"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+    </TableRow>
+
+    <!-- Item 2 -->
+    <TableRow android:background="#EFEBE9">
+        <TextView android:text="strawberry Cake"
+            android:padding="12dp"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+        <TextView android:text="Rp20.000"
+            android:padding="12dp"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+    </TableRow>
+
+    <!-- Item 3 -->
+    <TableRow android:background="#D7CCC8">
+        <TextView android:text="cheese Cake"
+            android:padding="12dp"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+        <TextView android:text="Rp22.000"
+            android:padding="12dp"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+    </TableRow>
+
+    <!-- Item 4 -->
+    <TableRow android:background="#EFEBE9">
+        <TextView android:text="Toffea Nut"
+                    android:padding="12dp"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+        <TextView android:text="Rp24.000"
+                    android:padding="12dp"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+    </TableRow>
+
+    <!-- iTEM 5 -->
+    <TableRow android:background="#D7CCC8">
+        <TextView android:text="puding manggo"
+                    android:padding="12dp"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+        <TextView android:text="Rp22.000"
+                    android:padding="12dp"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+    </TableRow>
+</TableLayout>
